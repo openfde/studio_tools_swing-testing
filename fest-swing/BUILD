@@ -12,7 +12,7 @@ iml_module(
     # do not sort: must match IML order
     deps = [
         "@intellij//:intellij-sdk",
-        "@intellij//:com.intellij.java",
+        "//prebuilts/studio/intellij-sdk:com.intellij.java",
         "//tools/swing-testing/fest-swing/lib:fest-reflect-2.0-SNAPSHOT",
         "//tools/swing-testing/fest-swing/lib:fest",
         "//tools/adt/idea/.idea/libraries:mockito[test]",
